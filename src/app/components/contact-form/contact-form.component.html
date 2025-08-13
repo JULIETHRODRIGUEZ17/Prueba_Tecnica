@@ -1,0 +1,24 @@
+<div class="row justify-content-center">
+  <div class="col-lg-6 col-md-8 col-sm-10">
+    <h2 class="mb-4 text-center">{{ contactToEdit ? 'Editar Contacto' : 'Agregar Contacto' }}</h2>
+    <form (ngSubmit)="saveContact()">
+      <div class="mb-3">
+        <label for="name" class="form-label"><strong>Nombre</strong></label>
+        <input type="text" [(ngModel)]="newContact.name" name="name" class="form-control" placeholder="Nombre" required>
+      </div>
+      <div class="mb-3">
+        <label for="phone" class="form-label"><strong>Teléfono</strong></label>
+        <input type="text" [(ngModel)]="newContact.phone" name="phone" class="form-control" placeholder="Teléfono" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label"><strong>Email</strong></label>
+        <input type="text" [(ngModel)]="newContact.email" name="email" class="form-control" placeholder="Email">
+      </div>
+      <div class="d-grid gap-2">
+        <button type="submit" class="btn" [ngClass]="{'btn-primary': contactToEdit, 'btn-success': !contactToEdit}">
+          {{ contactToEdit ? 'Guardar Cambios' : 'Agregar' }}
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
