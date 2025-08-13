@@ -1,0 +1,7 @@
+<h2>{{ contactToEdit ? 'Editar Contacto' : 'Agregar Contacto' }}</h2>
+<form (ngSubmit)="saveContact()">
+  <input type="text" [(ngModel)]="newContact.name" name="name" placeholder="Nombre" required>
+  <input type="text" [(ngModel)]="newContact.phone" name="phone" placeholder="Teléfono" required>
+  <input type="text" [(ngModel)]="newContact.email" name="email" placeholder="Email">
+  <button type="submit">{{ contactToEdit ? 'Guardar Cambios' : 'Agregar' }}</button>
+</form>

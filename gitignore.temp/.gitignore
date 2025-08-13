@@ -1,0 +1,13 @@
+# .NET
+bin/
+obj/
+.vs/
+
+# Angular
+/contacts-app/dist/
+/contacts-app/node_modules/
+.angular/
+
+# Otros
+*.exe
+*.dll

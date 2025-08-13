@@ -1,0 +1,21 @@
+<div style="text-align: center;">
+  <h2>Lista de Contactos</h2>
+  <input 
+    type="text" 
+    [(ngModel)]="searchTerm" 
+    (ngModelChange)="getContacts()" 
+    placeholder="Buscar por nombre"
+  >
+  <div *ngIf="contacts.length > 0">
+    <ul>
+      <li *ngFor="let contact of contacts">
+        {{ contact.name }} - {{ contact.phone }} - {{ contact.email }}
+        <button (click)="editContact(contact)">Editar</button>
+        <button (click)="deleteContact(contact.id)">Eliminar</button>
+      </li>
+    </ul>
+  </div>
+  <div *ngIf="contacts.length === 0">
+    <p>No hay contactos agregados.</p>
+  </div>
+</div>

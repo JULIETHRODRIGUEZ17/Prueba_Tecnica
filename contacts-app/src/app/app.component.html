@@ -1,0 +1,12 @@
+<div style="text-align:center">
+  <h1>Gestión de Contactos</h1>
+  <app-contact-form 
+    (contactAdded)="contactList.getContacts()"
+    [contactToEdit]="selectedContact"
+  ></app-contact-form>
+  <hr>
+  <app-contact-list 
+    #contactList 
+    (editContactEvent)="selectedContact = $event"
+  ></app-contact-list>
+</div>
