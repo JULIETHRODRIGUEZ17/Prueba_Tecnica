@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Jb9OMsjUw1Y=",
+  "dgSpecHash": "MDUKfiUw0q0=",
   "success": true,
-  "projectFilePath": "C:\\PRUEBA TECNICA\\Contacts\\Contacts\\Contacts.csproj",
+  "projectFilePath": "C:\\PRUEBA TECNICA\\Contacts\\contacts-app\\Contacts\\Contacts.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Julieth.rodriguez\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
     "C:\\Users\\Julieth.rodriguez\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",
